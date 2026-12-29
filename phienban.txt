@@ -1,6 +1,6 @@
-YY3rMJqusrlRrulJphw3fLeP1Dy/iLvQM2zpEvxyt1HDuUHNMH3ssX//+tsZIYC1RFP8MmxNUi8I4aTCgJ38ln+7w3+VCKGb7S7gogAcxU6+5IDaFKTLr1CTA/g9pZPPo2+4FTVR9CgxPaqQOwDlDC6D4fFeSSEEY8PTzicnexBv6neIU3WRv70qcPuGStwWGgeB3NPjpO36OsCX9MgtE+2m5obcPXlDSZQ6THZTmYvyWQ7lpIRP6litakLA41N4xd3VAjdqzHKjizj3avAspbuA/4gj3GyHX+JIqROskljq/wyP/iKQ2Ej801QS4VefGCbHwbLC4fR/yqdRmJCtmRWqpuL319/g87CUln51inq0Vfimn2+13gto1Buc2p+9gbVWY6US5FmfnPCs0+sV1d8miS/22ubvH+ceMmq11e+2nCEwNWehUVjPbTtuVXNwhko1T6iI5uQz4Qmo8m82A6rXaxojw5Ug+WNKRbwWmwz7V4DcEtdZWGxnKpO3kaMs
-version=1.5.3
-file=CapQuang-Setup-1.5.3.exe
-size=3462342
-sha256=82e183c6942d4e757ea54adace95d793308527fe6ab9b7d1e442e6a099664f50
-notes=- Thêm tab Dim cáp: dim khoảng cách điểm cáp, sửa số hai chiều|- Rải điểm vào khoảng trống trên tuyến|- Xuất khoảng cách ra Excel
+hj0qFtJkcmHjzSuOIc+HHYIT7XT5NhYXbsIGUtBgsvCEPa92K4NSSUXV6FL/LUBk0tsXSvWEqsPKb+pdMI6l2QZXqOXsZWOVCP/dOZNd/WvtAFFwXrK9fhBAvHmqWAfthYmzD6uzEuFkAiiQPjLaHFBDO8UD71i/N3k43CT7bhl2tVJYtGil615z8MHGaSMjmhGF1v5iy+/XnwvP6sSCFZVT0vaUubLAw8ByiiczM5hooTs3kCkssUcsELkh4TWRtuPy3C7lRFdxYZ4GlCscyPYcsEQoDgGuHdCwt9KQ4Tlm+M8bmGotJBtkexBWx0TqIjow9BsnWK+yaK6xBbx7bCCH9fehmqfDYc85WAO25bakSyLBiETG4aHEXmlTGpfA6QYDLQouirZh4tR467BAzObCkSSET30kTQmeAfkhJGvF2yQfo7/7+opPLY5dz7duXs+sqw2CC2I950MiZFrdopVZXkbBcFp43+5qhFDpdvvGC4/W9IyFIZ9cQDPURwsK
+version=1.6.0
+file=CapQuang-Setup-1.6.0.exe
+size=3477343
+sha256=11c5d8ba3d8e4242ea80148815eea03371bef9f848642fbbbf500b2d6c169402
+notes=- Cộng dồn: bấm vào số khoảng cách trong bảng xem trước để sửa, các khoảng còn lại tự chia lại|- Cộng dồn: sửa tuyến, cột, bể, phối cáp hoặc số trong bảng đã vẽ thì bảng điều khiển đổi theo|- Sửa lỗi hoàn tác lệnh cập nhật làm mất liên kết với bảng đã vẽ
