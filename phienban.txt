@@ -1,6 +1,6 @@
-hj0qFtJkcmHjzSuOIc+HHYIT7XT5NhYXbsIGUtBgsvCEPa92K4NSSUXV6FL/LUBk0tsXSvWEqsPKb+pdMI6l2QZXqOXsZWOVCP/dOZNd/WvtAFFwXrK9fhBAvHmqWAfthYmzD6uzEuFkAiiQPjLaHFBDO8UD71i/N3k43CT7bhl2tVJYtGil615z8MHGaSMjmhGF1v5iy+/XnwvP6sSCFZVT0vaUubLAw8ByiiczM5hooTs3kCkssUcsELkh4TWRtuPy3C7lRFdxYZ4GlCscyPYcsEQoDgGuHdCwt9KQ4Tlm+M8bmGotJBtkexBWx0TqIjow9BsnWK+yaK6xBbx7bCCH9fehmqfDYc85WAO25bakSyLBiETG4aHEXmlTGpfA6QYDLQouirZh4tR467BAzObCkSSET30kTQmeAfkhJGvF2yQfo7/7+opPLY5dz7duXs+sqw2CC2I950MiZFrdopVZXkbBcFp43+5qhFDpdvvGC4/W9IyFIZ9cQDPURwsK
-version=1.6.0
-file=CapQuang-Setup-1.6.0.exe
-size=3477343
-sha256=11c5d8ba3d8e4242ea80148815eea03371bef9f848642fbbbf500b2d6c169402
-notes=- Cộng dồn: bấm vào số khoảng cách trong bảng xem trước để sửa, các khoảng còn lại tự chia lại|- Cộng dồn: sửa tuyến, cột, bể, phối cáp hoặc số trong bảng đã vẽ thì bảng điều khiển đổi theo|- Sửa lỗi hoàn tác lệnh cập nhật làm mất liên kết với bảng đã vẽ
+M4vyw+ojJoSvuVjj7MsH3BzV+ylYbcMFys7jadBr0qh2i7JsCdOhetE9jnE+lVxxPzEfj2tphxy/61aMIb5tNPOD+hEPXQL9Vyf10R1zc7CeyszxSBHO87vj6vaEdW1Cdc3AboVKiFKhNoRiAa9sg1zxzkJudZmyrG0fEbDzc131YqXwmfEPQe/G0T/zBNOVEhUhs+6c/0JEpiDm/wUjTu11d3H8vIYOCWR/0VHMcwLLbfReehcwrdk6A5mBJBwc6FKl8ma5w6sQDlxgM4SFKtazY1k8Fs3T9RW5bCa+S8k5pxriyhUoWxxrYjehr8SGEh6HfQChIx+2oe14gx1wPes58w/dZhiLn2WqsU9ZUZF1qnjHJPMGJFlzmGTqEIqiXS2vt/L2ldrHZTKvL5DMIPbk7bC+vBAYnxnZQ6o5BjCe06Uh3giRW4LRfigO+6HotQyiJpv8dbk9su6T7jszX1TNtwRyBjoDjWH859MA1Ec9Gjeg27QZGyJYI21wbaWU
+version=1.8.1
+file=CapQuang-Setup-1.8.1.exe
+size=3507494
+sha256=bb4ec50aa62f4c82d0169c518280768abb8851bae41fa2cbda3ab47d75e1ac33
+notes=- Bảng Cáp quang không tự hiện khi mở AutoCAD và ở tab Start, chỉ mở khi bấm|- Cắt tuyến và Cộng dồn chỉ quét vùng được chọn, Cộng dồn chỉ quét trên layout|- Tên tuyến là điểm đầu - điểm cuối, đọc theo tên trạm và mã trạm|- Số tranh theo tuyến BV-1.1, BV-1.2 rồi BV-2.1, sửa được mẫu số và số riêng từng tuyến|- Khung tên và bố cục viewport lưu làm mặc định cho bản vẽ chưa có khung|- Tự tạo kiểu chữ Hung và style3 khi bản vẽ thiếu|- Line scale tuyến cáp mặc định 4|- Cắt tuyến bỏ phân biệt chính phụ, thêm nút Sắp xếp|- Cộng dồn vẽ và cập nhật bảng cho nhiều tuyến một lần
