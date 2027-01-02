@@ -1,6 +1,6 @@
-iZojkMkz+jCoXyQHs6xigw7s8wlu5riD7UB8RgL2lbI0CxU4OQy/PRxGLfpZgbn+XqWspNceGLMLpAqZwBn6x45xXKMPD+RG80HMP7ryBEEcvsnObNfn7wj0LQ8bZq8hl4CPs2GtzntmNFT74tmef+G9bUPXH8hBNyzH7CbXgp7ytvXhVwwTRi6bvz7RnIs40zIsO5B0mHmEj3qUAQoJGWw8QO7iBIZ+1bjSaR6DH2lrBcFMmABH9OpW5oxBIkH/0zVMt0pLXIAxXJ+5ekpjyyDlZskDLAQw+uoLPAPbvJiRh0iyiUTKiJCqd4arMS7FQcnsq+ka1SpGOGBhplYrblmVom+iXjV/prbWzwl3FwFH30WWD61yPD0ELZ/HAgatNTN2i4iH7NDfHRJYuzEjr6SjK97yF+lbYt4WRCFbiyqBk46kdj+xamm3THfO4il7sMIgpheb4T17Scq/ysb+IXkg9LqqLqgaDsB9Xp3CFwzX9Z+UwLjkyXqT2eiWA42r
-version=1.8.2
-file=CapQuang-Setup-1.8.2.exe
-size=3505666
-sha256=efba019692fa9d09c928b5848c931321ff118c4f9cc0480cffa38c72e01f47a9
-notes=- Sửa kinh tuyến trục 14 tỉnh: Cần Thơ, Hậu Giang, Bà Rịa - Vũng Tàu, Hà Nam, Ninh Bình, Hà Giang, Hà Tĩnh, Hòa Bình, Lào Cai, Quảng Trị, Thái Nguyên, Bắc Kạn, Huế, Tuyên Quang|- Bản vẽ cũ của 14 tỉnh này: muốn vẽ tiếp thì bỏ dấu Tự nhận hệ tọa độ và gõ lại kinh tuyến cũ|- Vùng chưa rõ tỉnh thì báo chọn tỉnh, không tự đoán kinh tuyến nữa|- Đồng mức hết lệch khoảng 5 m về phía tây và phía bắc|- Nên xem lại tên tỉnh tự nhận trước khi tạo nền, nhất là chỗ giáp ranh như Long Xuyên
+asaEfKzM3lEey+1EC4dsDR2sOjuvt3UldCSaUpvFP+Do9RIxSFgplXxe7qmKXpA1FY6NlOYrzSAD751GDSwecMK9s6TGnjqWV7+sgZH8p3nQ1kiFLzT7O2VEI/x5C2KxBqysgSP9iCKuUGodujuyBq6T2rDQ2FtKU1F+i2/CdRK7KWIzyu3t2+pxEESxIeMnNqZIu/eF5XpZZZsFsUYT+0mO3NNQ04AnrE3MjdPXv99MrIPR+XZiJkRjlAyPqcXkjBNGdcN8//gyocEcoK6754zMxUEmtw3qeMRRjonFumki0wEwsmtS1ha2+PLZ3DAeRiqv5HqfEb2l9z9U6LzJ1NIod/7gSsf7e9YJSZV027lyMLUur7tWNdvPz7/fatKCcdNUzd+dB/qAfXMuE9JABWgTaeCYjSPxZV5EV3Ag9/15SYZVBw1R7oi/23jdUUf8DnihevSmUFUrRf8zFBG9fybLGWnyCK8EU0ZVnx3oZY4K1ZSrwrdJYrqjKiJQiIuB
+version=1.8.3
+file=CapQuang-Setup-1.8.3.exe
+size=3612319
+sha256=92df9d71a1f2905cfca0e4287f62c5b36a443603f33223f493ae520421fa57f1
+notes=- Tự nhận đủ 63 tỉnh theo ranh giới thật, Long Xuyên không còn bị nhận nhầm thành Đồng Tháp|- Tuyến sát ranh hoặc qua hai tỉnh khác kinh tuyến trục thì hiện dòng CHÚ Ý để xem lại tỉnh|- Ngoài biển hoặc ngoài Việt Nam thì báo tự chọn tỉnh|- Ranh tỉnh trước sáp nhập, dữ liệu © OpenStreetMap contributors (ODbL)
